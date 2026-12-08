@@ -22,7 +22,7 @@ export const profile = {
   // Versión corta para la barra de navegación.
   shortName: "Ramiro Ferrari",
   role: {
-    es: "Desarrollador web junior",
+    es: "Desarrollador web",
     en: "Junior web developer",
   } satisfies Localized,
   location: "Mendoza, Argentina",
